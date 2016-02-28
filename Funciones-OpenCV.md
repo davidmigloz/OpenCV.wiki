@@ -1,5 +1,5 @@
 - **[Mat::at](http://docs.opencv.org/2.4/modules/core/doc/basic_structures.html#mat-at):** devuelve una referencia al elemento específico de la matriz de la imagen.
-  ```c++
+  - ```c++
   image.at<Vec3b>(Point(col, row)) = Vec3b(0, 0, 0);
   ```
 - **[calcHist](http://docs.opencv.org/2.4/modules/imgproc/doc/histograms.html?highlight=calchist#calchist):** calcula el histograma de un conjunto de matrices.
