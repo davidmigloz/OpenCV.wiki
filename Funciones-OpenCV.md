@@ -17,3 +17,11 @@ line(histImage,
   Point(bin_width * (i), hist_height - cvRound(r_hist.at<float>(i))),
   Scalar(0, 0, 255), 2, 8, 0);
 ```
+- **[LUT](http://docs.opencv.org/2.4/modules/core/doc/operations_on_arrays.html?highlight=lut#lut)**: crea una look-up table para transformar una array.
+```c++
+Mat lut(1, 256, CV_8U);
+for (int i = 0; i < 256; i++) {
+  lut.at<uchar>(i) = 255 - i; // Invert
+}
+LUT(image, lut, result);
+```
